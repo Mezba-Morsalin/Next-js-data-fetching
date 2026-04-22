@@ -1,0 +1,106 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "brand": "SoundMax",
+      "price": 30.99,
+      "category": "Electronics",
+      "inStock": true,
+      "rating": 4.5,
+      "image": "https://via.placeholder.com/300x300.png?text=Headphones"
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Pro",
+      "brand": "TechTime",
+      "price": 99.99,
+      "category": "Wearables",
+      "inStock": true,
+      "rating": 4.2,
+      "image": "https://via.placeholder.com/300x300.png?text=Smart+Watch"
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mouse RGB",
+      "brand": "ClickStorm",
+      "price": 29.99,
+      "category": "Accessories",
+      "inStock": false,
+      "rating": 4.0,
+      "image": "https://via.placeholder.com/300x300.png?text=Gaming+Mouse"
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Keyboard",
+      "brand": "KeyMaster",
+      "price": 49.99,
+      "category": "Accessories",
+      "inStock": true,
+      "rating": 4.7,
+      "image": "https://via.placeholder.com/300x300.png?text=Keyboard"
+    },
+    {
+      "id": 5,
+      "name": "USB-C Fast Charger",
+      "brand": "PowerUp",
+      "price": 14.99,
+      "category": "Electronics",
+      "inStock": true,
+      "rating": 4.3,
+      "image": "https://via.placeholder.com/300x300.png?text=Charger"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "price": 15.99,
+      "category": "Self-Help",
+      "rating": 4.8,
+      "inStock": true,
+      "image": "https://via.placeholder.com/300x400.png?text=Atomic+Habits"
+    },
+    {
+      "id": 2,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "price": 19.99,
+      "category": "Fiction",
+      "rating": 4.6,
+      "inStock": true,
+      "image": "https://via.placeholder.com/300x400.png?text=The+Alchemist"
+    },
+    {
+      "id": 3,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "price": 11.5,
+      "category": "Finance",
+      "rating": 4.4,
+      "inStock": false,
+      "image": "https://via.placeholder.com/300x400.png?text=Rich+Dad+Poor+Dad"
+    },
+    {
+      "id": 4,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "price": 24.99,
+      "category": "Programming",
+      "rating": 4.7,
+      "inStock": true,
+      "image": "https://via.placeholder.com/300x400.png?text=Clean+Code"
+    },
+    {
+      "id": 5,
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "price": 44.99,
+      "category": "Productivity",
+      "rating": 4.5,
+      "inStock": true,
+      "image": "https://via.placeholder.com/300x400.png?text=Deep+Work"
+    }
+  ]
+}
